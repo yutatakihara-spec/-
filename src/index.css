@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Work+Sans:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-secondary-fixed-dim: #e0c29f;
+  --color-outline-variant: #c1c9ba;
+  --color-error: #ba1a1a;
+  --color-surface: #fef9eb;
+  --color-on-tertiary-container: #8fa492;
+  --color-surface-dim: #dedacc;
+  --color-outline: #717a6c;
+  --color-on-tertiary-fixed-variant: #394b3d;
+  --color-primary-container: #004000;
+  --color-on-secondary-fixed-variant: #584329;
+  --color-inverse-primary: #97d785;
+  --color-surface-bright: #fef9eb;
+  --color-tertiary-fixed-dim: #b7ccb9;
+  --color-on-surface-variant: #41493d;
+  --color-surface-variant: #e7e2d5;
+  --color-primary-fixed-dim: #97d785;
+  --color-inverse-on-surface: #f5f1e3;
+  --color-surface-container-low: #f8f3e5;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-fixed: #281803;
+  --color-secondary: #715a3e;
+  --color-on-tertiary-fixed: #0e1f13;
+  --color-surface-container-highest: #e7e2d5;
+  --color-secondary-container: #fdddb9;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-container: #786044;
+  --color-on-error-container: #93000a;
+  --color-on-secondary: #ffffff;
+  --color-inverse-surface: #323127;
+  --color-on-error: #ffffff;
+  --color-on-primary-container: #70ae61;
+  --color-on-background: #1d1c14;
+  --color-surface-container-high: #ede8da;
+  --color-error-container: #ffdad6;
+  --color-primary: #002800;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #283a2d;
+  --color-background: #fef9eb;
+  --color-surface-container: #f2eee0;
+  --color-surface-tint: #316b27;
+  --color-on-surface: #1d1c14;
+  --color-secondary-fixed: #fdddb9;
+  --color-on-primary-fixed: #002200;
+  --color-tertiary: #132418;
+  --color-primary-fixed: #b2f39f;
+  --color-tertiary-fixed: #d3e8d5;
+  --color-on-primary-fixed-variant: #175210;
+
+  --font-headline: "Noto Serif JP", serif;
+  --font-body: "Work Sans", "Noto Sans JP", sans-serif;
+  --font-label: "Work Sans", "Noto Sans JP", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body selection:bg-secondary-fixed-dim selection:text-on-secondary-fixed;
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+}
